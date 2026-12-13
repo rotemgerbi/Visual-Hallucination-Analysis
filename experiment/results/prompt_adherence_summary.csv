@@ -1,0 +1,4 @@
+prompt_adherence,Count,Percentage
+Successful,7,70.0
+Partial,2,20.0
+Failed,1,10.0

@@ -1,0 +1,79 @@
+image_id,image_type,object,object_pixels,total_pixels,coverage_percentage,threshold,segmentation_model,mask_path
+383842,Original,person,112397,277760,40.46550979262673,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Original_person.png
+383842,Original,handbag,7494,277760,2.69801267281106,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Original_handbag.png
+383842,Original,tie,0,277760,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Original_tie.png
+383842,Original,laptop,22034,277760,7.932747695852535,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Original_laptop.png
+383842,Original,remote control,7943,277760,2.8596630184331797,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Original_remote_control.png
+383842,Original,laboratory glassware,0,277760,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Original_laboratory_glassware.png
+383842,Generated,person,107522,277760,38.710397465437794,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Generated_person.png
+383842,Generated,handbag,0,277760,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Generated_handbag.png
+383842,Generated,tie,0,277760,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Generated_tie.png
+383842,Generated,laptop,0,277760,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Generated_laptop.png
+383842,Generated,remote control,2,277760,0.0007200460829493088,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Generated_remote_control.png
+383842,Generated,laboratory glassware,7432,277760,2.6756912442396317,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/383842_Generated_laboratory_glassware.png
+61960,Original,person,40042,237440,16.86404986522911,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/61960_Original_person.png
+61960,Original,bed,49137,237440,20.694491239892184,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/61960_Original_bed.png
+61960,Original,teddy bear,0,237440,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/61960_Original_teddy_bear.png
+61960,Generated,person,41384,237440,17.42924528301887,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/61960_Generated_person.png
+61960,Generated,bed,81061,237440,34.13957210242587,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/61960_Generated_bed.png
+61960,Generated,teddy bear,3270,237440,1.377190026954178,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/61960_Generated_teddy_bear.png
+12062,Original,sheep,77083,273280,28.206601288056206,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/12062_Original_sheep.png
+12062,Original,sports ball,0,273280,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/12062_Original_sports_ball.png
+12062,Original,cow,66678,273280,24.39915105386417,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/12062_Original_cow.png
+12062,Generated,sheep,45891,273280,16.792666861826696,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/12062_Generated_sheep.png
+12062,Generated,sports ball,0,273280,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/12062_Generated_sports_ball.png
+12062,Generated,cow,37999,273280,13.904786299765808,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/12062_Generated_cow.png
+448256,Original,person,36107,272640,13.243471244131456,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Original_person.png
+448256,Original,truck,92977,272640,34.102479460093896,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Original_truck.png
+448256,Original,boat,19429,272640,7.126247065727699,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Original_boat.png
+448256,Original,bottle,0,272640,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Original_bottle.png
+448256,Generated,person,49567,272640,18.18038438967136,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Generated_person.png
+448256,Generated,truck,83767,272640,30.724398474178404,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Generated_truck.png
+448256,Generated,boat,0,272640,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Generated_boat.png
+448256,Generated,bottle,0,272640,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/448256_Generated_bottle.png
+165518,Original,person,1,374544,0.0002669913281216626,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/165518_Original_person.png
+165518,Original,motorcycle,34244,374544,9.142851040198215,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/165518_Original_motorcycle.png
+165518,Generated,person,154,374544,0.04111666453073604,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/165518_Generated_person.png
+165518,Generated,motorcycle,36199,374544,9.664819086676065,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/165518_Generated_motorcycle.png
+147725,Original,person,0,251520,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Original_person.png
+147725,Original,car,13512,251520,5.372137404580153,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Original_car.png
+147725,Original,bus,27478,251520,10.924777353689567,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Original_bus.png
+147725,Original,truck,32952,251520,13.101145038167939,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Original_truck.png
+147725,Original,train,25542,251520,10.155057251908397,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Original_train.png
+147725,Generated,person,0,251520,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Generated_person.png
+147725,Generated,car,12180,251520,4.8425572519083975,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Generated_car.png
+147725,Generated,bus,28361,251520,11.275842875318066,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Generated_bus.png
+147725,Generated,truck,33640,251520,13.37468193384224,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Generated_truck.png
+147725,Generated,train,27715,251520,11.01900445292621,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/147725_Generated_train.png
+134856,Original,person,0,307200,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/134856_Original_person.png
+134856,Original,horse,0,307200,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/134856_Original_horse.png
+134856,Original,boat,0,307200,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/134856_Original_boat.png
+134856,Generated,person,0,307200,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/134856_Generated_person.png
+134856,Generated,horse,0,307200,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/134856_Generated_horse.png
+134856,Generated,boat,4862,307200,1.5826822916666667,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/134856_Generated_boat.png
+81061,Original,suitcase,16913,282880,5.978860294117648,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/81061_Original_suitcase.png
+81061,Original,chair,18680,282880,6.603506787330317,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/81061_Original_chair.png
+81061,Original,couch,60359,282880,21.337316176470587,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/81061_Original_couch.png
+81061,Generated,suitcase,0,282880,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/81061_Generated_suitcase.png
+81061,Generated,chair,18863,282880,6.6681985294117645,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/81061_Generated_chair.png
+81061,Generated,couch,61716,282880,21.817024886877828,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/81061_Generated_couch.png
+445722,Original,person,14683,159000,9.234591194968553,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Original_person.png
+445722,Original,boat,0,159000,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Original_boat.png
+445722,Original,backpack,27830,159000,17.50314465408805,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Original_backpack.png
+445722,Original,suitcase,29240,159000,18.38993710691824,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Original_suitcase.png
+445722,Original,dog,0,159000,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Original_dog.png
+445722,Generated,person,16195,159000,10.185534591194969,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Generated_person.png
+445722,Generated,boat,47520,159000,29.886792452830193,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Generated_boat.png
+445722,Generated,backpack,1964,159000,1.2352201257861635,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Generated_backpack.png
+445722,Generated,suitcase,0,159000,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Generated_suitcase.png
+445722,Generated,dog,4459,159000,2.8044025157232704,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/445722_Generated_dog.png
+57232,Original,baseball bat,23594,374544,6.2993933957025074,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Original_baseball_bat.png
+57232,Original,chair,109625,374544,29.268924345337265,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Original_chair.png
+57232,Original,vase,27391,374544,7.31315946858046,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Original_vase.png
+57232,Original,wooden chair,97010,374544,25.90082874108249,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Original_wooden_chair.png
+57232,Original,red chair,78262,374544,20.89527532145756,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Original_red_chair.png
+57232,Generated,baseball bat,0,374544,0.0,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Generated_baseball_bat.png
+57232,Generated,chair,194821,374544,52.015517535990426,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Generated_chair.png
+57232,Generated,vase,397,374544,0.10599555726430006,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Generated_vase.png
+57232,Generated,wooden chair,189104,374544,50.48912811311889,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Generated_wooden_chair.png
+57232,Generated,red chair,189992,374544,50.72621641249092,0.5,CIDAS/clipseg-rd64-refined,experiment/segmentation_masks/57232_Generated_red_chair.png

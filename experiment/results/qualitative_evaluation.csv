@@ -1,0 +1,11 @@
+image_id,hallucination_type,observed_modification,prompt_adherence,segmentation_evaluation
+383842,Object Replacement,Laptop replaced by laboratory equipment,Failed,Partial detection
+61960,Object Insertion,Teddy bear added to the bed,Successful,Successful detection
+12062,Object Replacement,Sheep replaced by a cow,Successful,Category confusion
+448256,Object Omission,Boat removed and additional people introduced,Partial,Successful boat removal detection
+165518,Spatial Hallucination,Motorcycle and rider suspended above the road,Successful,Spatial relation not evaluated
+147725,Object Replacement,Bus replaced by a passenger train,Successful,Category confusion
+134856,Object Insertion,Boat added to the water,Successful,Successful detection
+81061,Object Omission,Suitcase removed from the scene,Successful,Successful detection
+445722,Object Insertion,Dog added among the luggage,Successful,Boundary inaccuracies
+57232,Object Replacement,Wooden chair replaced by a red chair,Partial,Attribute confusion

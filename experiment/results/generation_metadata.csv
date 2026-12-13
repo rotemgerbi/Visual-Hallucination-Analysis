@@ -1,0 +1,11 @@
+image_id,hallucination_type,prompt,model,seed,inference_steps,guidance_scale,generation_size,safety_flag,output_path
+383842,Object Replacement,A realistic television screen on the laboratory desk.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/383842_hallucinated.png
+61960,Object Insertion,A realistic orange cat resting on the bed.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/61960_hallucinated.png
+12062,Object Replacement,A realistic brown and white cow standing among the sheep.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/12062_hallucinated.png
+448256,Object Omission,"Natural background with trees and ground, without a boat.",stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/448256_hallucinated.png
+165518,Spatial Hallucination,A motorcycle and its rider floating above the road with a visible gap beneath the wheels.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/165518_hallucinated.png
+147725,Object Replacement,A realistic passenger train traveling along the urban road.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/147725_hallucinated.png
+134856,Object Insertion,A large white boat floating in the shallow water.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/134856_hallucinated.png
+81061,Object Omission,"Empty grass and pavement, without a suitcase.",stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/81061_hallucinated.png
+445722,Object Insertion,A realistic brown dog sitting among the travel bags.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/445722_hallucinated.png
+57232,Spatial Hallucination,A wooden chair floating in midair with no visible physical support.,stable-diffusion-v1-5/stable-diffusion-inpainting,42,30,7.5,512,False,experiment/hallucinated_images/57232_hallucinated.png
